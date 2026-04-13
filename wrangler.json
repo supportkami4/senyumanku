@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "senyumanku",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "9a2897c0-92b7-4a90-87e3-e0b4ec819226",
+			"database_name": "senyumanku"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
